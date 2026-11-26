@@ -185,6 +185,7 @@ if book is not None or manual_entry:
         [
             "Paperback",
             "Hardcover",
+            "Boardbook",
         ],
         index=0,
     )
